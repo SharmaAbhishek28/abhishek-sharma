@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.classList.add('js')</script>
+  <script>
+    /* the 3D sketchbook only where it is comfortable: a wide screen, a mouse or trackpad, motion allowed.
+       Everyone else, and anyone who picks "Read it as a page", gets the plain page below. */
+    (function () {
+      var r = document.documentElement, mm = function (q) { return window.matchMedia && matchMedia(q).matches; };
+      if (mm('(min-width: 901px) and (hover: hover) and (pointer: fine)') && !mm('(prefers-reduced-motion: reduce)') && !/[?&]plain/.test(location.search)) {
+        r.classList.add('ba-can3d');
+        try { if (sessionStorage.getItem('ba-plain') === '1') return; } catch (e) {}
+        r.classList.add('ba-3d');
+      }
+    })();
+  </script>
+  <title>About Abhishek Sharma: from the Centre of Metaverse to product design — the Design loop — human-in-loop.dev</title>
+  <meta name="description" content="Abhishek Sharma's journey in order: the Centre of Metaverse, Footprints and Conatus, the Smart India Hackathon finals, a UX hackathon win at IIT Delhi, Incursion, and product design at Fragment.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="canonical" href="https://sharmaabhishek28.github.io/abhishek-sharma/about/">
+  <link rel="alternate" type="text/markdown" title="About Abhishek Sharma in Markdown" href="https://sharmaabhishek28.github.io/abhishek-sharma/about.md">
+  <meta property="og:title" content="About Abhishek Sharma">
+  <meta property="og:description" content="From college societies and hackathons to product design at Fragment: the story so far, in order.">
+  <meta property="og:url" content="https://sharmaabhishek28.github.io/abhishek-sharma/about/">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="https://sharmaabhishek28.github.io/abhishek-sharma/assets/img/design/portrait.webp">
+  <meta property="og:image:alt" content="Abhishek sitting at a glass table in a black jacket and a white roll-neck">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Abhishek Sharma">
+  <meta name="twitter:description" content="From college societies and hackathons to product design at Fragment: the story so far, in order.">
+  <meta name="twitter:image" content="https://sharmaabhishek28.github.io/abhishek-sharma/assets/img/design/portrait.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://sharmaabhishek28.github.io/abhishek-sharma/about/#page",
+        "url": "https://sharmaabhishek28.github.io/abhishek-sharma/about/",
+        "name": "About Abhishek Sharma",
+        "isPartOf": { "@id": "https://sharmaabhishek28.github.io/abhishek-sharma/#page" },
+        "mainEntity": { "@id": "https://human-in-loop.dev/#abhishek" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://human-in-loop.dev/#abhishek",
+        "name": "Abhishek Sharma",
+        "jobTitle": "Product Designer",
+        "worksFor": { "@type": "Organization", "name": "Fragment" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Ajay Kumar Garg Engineering College" },
+        "sameAs": ["https://www.linkedin.com/in/sharma-abhii/"]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://human-in-loop.dev/" },
+          { "@type": "ListItem", "position": 2, "name": "The Design loop", "item": "https://sharmaabhishek28.github.io/abhishek-sharma/" },
+          { "@type": "ListItem", "position": 3, "name": "About", "item": "https://sharmaabhishek28.github.io/abhishek-sharma/about/" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preload" href="/abhishek-sharma/assets/fonts/outfit-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="/abhishek-sharma/assets/css/design.css">
+  <link rel="stylesheet" href="/abhishek-sharma/assets/css/work.css">
+  <link rel="stylesheet" href="/abhishek-sharma/assets/css/design-about.css">
+  <link rel="stylesheet" href="/abhishek-sharma/assets/css/foot.css">
+  <script src="/abhishek-sharma/assets/js/vendor/gsap.min.js" defer></script>
+  <script src="/abhishek-sharma/assets/js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="/abhishek-sharma/assets/js/work.js" defer></script>
+  <script type="module" src="/abhishek-sharma/assets/js/design-about/world.js"></script>
+  <script src="/abhishek-sharma/assets/js/foot.js" defer></script>
+</head>
+<body class="dz wk ba">
+  <a class="skip" href="#main">Skip to content</a>
+  <!-- shown only while the 3D world loads: a line drawing itself -->
+  <div class="ba-load" aria-hidden="true"><svg viewBox="0 0 240 60"><path pathLength="1" d="M6 40 C 40 10, 70 52, 104 30 S 160 8, 186 34 S 222 50, 234 22"/></svg><p data-by="claude">sharpening the pencils</p></div>
+  <!--
+    Abhishek's About page, phase 1 of experimental-assets/plans/abhishek-about.md: the whole story as plain text, so it
+    reads with scripts off. The 3D sketchbook and corridor (three.js) come later as a layer over this page; each door
+    below is one room. The story is Abhishek's, told in chat on 2026-12-21 and from his LinkedIn posts, and approved by
+    him. Hover lines marked data-by="claude" are Claude's, for his review.
+  -->
+  <canvas class="dz-trail" aria-hidden="true"></canvas>
+
+  <header class="wk-top">
+    <a class="wk-back quipped" href="/abhishek-sharma/#about" aria-label="Back to the Design loop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5.5M11 6l-6 6 6 6"/></svg><span class="quip wk-q-back" aria-hidden="true" data-by="claude">back to the loop</span></a>
+    <nav class="wk-chapters" aria-label="Years">
+      <span class="wk-pill" aria-hidden="true"></span>
+      <a href="#akgec">2022</a>
+      <a href="#com">2023</a>
+      <a href="#ide-2024">2024</a>
+      <a href="#rescuex">2025</a>
+    </nav>
+    <a class="dz-btn dz-btn-blue dz-talk wk-talk" href="/abhishek-sharma/#contact"><span class="dz-roll"><span>Let's Contact</span><span aria-hidden="true">Let's Contact</span></span></a>
+  </header>
+
+  <main id="main">
+
+    <!-- The cover. In 3D this is the sketchbook on the table, with the props round it and Abhishek waving. -->
+    <section class="ba-cover" id="cover" aria-labelledby="ba-title">
+      <p class="ba-kick">About</p>
+      <h1 id="ba-title" class="ba-name">Abhishek Sharma</h1>
+      <p class="ba-line">Product Designer at Fragment.</p>
+      <p class="ba-small">B.Tech, Information Technology, Ajay Kumar Garg Engineering College, Ghaziabad. First Division with Honours.</p>
+
+      <span class="ba-hi" hidden data-by="claude">hi. yes, the whole book is about me.</span>
+      <h2 class="ba-loves-t">What I love</h2>
+      <ul class="ba-loves">
+        <li class="quipped" tabindex="0">Coding<span class="quip quip-tilt" aria-hidden="true" data-by="claude">ctrl+s every four seconds.</span></li>
+        <li class="quipped" tabindex="0">Designing<span class="quip quip-tilt" aria-hidden="true" data-by="claude">one more iteration. last one. promise.</span></li>
+        <li class="quipped" tabindex="0">Leading a team<span class="quip quip-tilt" aria-hidden="true" data-by="claude">says "quick sync" and means it.</span></li>
+        <li class="quipped" tabindex="0">Organising events<span class="quip quip-tilt" aria-hidden="true" data-by="claude">knows where the extension cords are.</span></li>
+        <li class="quipped" tabindex="0">Branding<span class="quip quip-tilt" aria-hidden="true" data-by="claude">has opinions about kerning.</span></li>
+        <li class="quipped" tabindex="0">Making an experience better<span class="quip quip-tilt" aria-hidden="true" data-by="claude">notices every push door with a pull handle.</span></li>
+      </ul>
+      <a class="ba-start" href="#akgec">Open the book<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15.5M6 13.5l6 6 6-6"/></svg></a>
+    </section>
+
+    <!-- The doors, one per society, job, event and post, in the order they happened. Text is Abhishek's: his story in
+         chat (2026-12-21), his LinkedIn posts and his Instagram captions. Photos are from those posts, at his request. -->
+
+    <section class="wk-sec ba-door" id="akgec" aria-labelledby="akgec-t" data-year="2022">
+      <p class="ba-door-n">College <span>November 2022</span></p>
+      <h2 id="akgec-t">Ghaziabad</h2>
+      <div class="ba-body">
+        <p>I started a B.Tech in Information Technology at Ajay Kumar Garg Engineering College, Ghaziabad.</p>
+      </div>
+      <dl class="ba-facts">
+        <div><dt>Nov 2022</dt><dd>B.Tech, Information Technology, AKGEC</dd></div>
+        <div><dt>First Division</dt><dd>with Honours</dd></div>
+      </dl>
+    </section>
+
+    <section class="wk-sec ba-door" id="com" aria-labelledby="com-t" data-year="2023">
+      <div class="wk-dotmark" aria-hidden="true"><canvas></canvas><svg viewBox="0 0 100 100"><path pathLength="1" d="M30 12 L70 12 L70 88 L30 88 Z M44 80 L56 80 M50 28 L64 36 L64 52 L50 60 L36 52 L36 36 Z M36 36 L50 44 L64 36 M50 44 L50 60"/></svg></div>
+      <p class="ba-door-n">Society <span>May 2023 to 2025</span></p>
+      <h2 id="com-t">Centre of Metaverse</h2>
+      <div class="ba-body">
+        <p>One evening in the mess, a friend was showing an AR dragon on his phone. He had built it himself. He told me a society called the Centre of Metaverse had put out a recruitment task, and anyone could build it and submit it.</p>
+        <p>I found their Instagram post and started building the game. I loved it so much that I kept adding animations and features. I got an interview, cleared it, and became a trainee.</p>
+        <p>For three months I learned GitHub, and Unity for 2D and 3D games. After the final assessment I was made a member. It was fun, very serious, and remarkable: I learned, I grew, and I found friends and seniors along the way.</p>
+      </div>
+      <dl class="ba-facts">
+        <div><dt>May 2023</dt><dd>AR/VR Developer</dd></div>
+        <div><dt>Jul 2024</dt><dd>Coordinator</dd></div>
+        <div><dt>May 2025</dt><dd>Head Coordinator</dd></div>
+      </dl>
+      <p class="ba-see">Its events have doors of their own, further down: Vision (May 2024) and Incursion (May 2025).</p>
+    </section>
+
+    <section class="wk-sec ba-door" id="footprints" aria-labelledby="footprints-t" data-year="2023">
+      <p class="ba-door-n">Society <span>May 2023</span></p>
+      <h2 id="footprints-t">Footprints</h2>
+      <div class="ba-body">
+        <p>I joined Footprints, the art society, as an artist.</p>
+      </div>
+      <blockquote class="ba-quote">
+        <p>Stepping into the past, dancing into the future with Team Footprints at Time Machine Club.</p>
+        <cite>My Instagram, March 2024</cite>
+      </blockquote>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/footprints-time-machine.webp" width="640" height="640" loading="lazy" decoding="async" alt="Abhishek in a striped shirt under a lattice ceiling of hanging spokes, at the Time Machine Club with Team Footprints"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/footprints-1.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Abhishek sitting behind a large painted banner titled Chayan, with a tree growing out of an open book under a starry sky and a Hindi poem"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/footprints-2.webp" width="1200" height="900" loading="lazy" decoding="async" alt="The Chayan banner again, a brighter take, with Abhishek smiling behind it in the art room"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/footprints-3.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Abhishek and Preet Rajput, in a volunteer badge, on the lawn at an evening event"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/footprints-4.webp" width="1200" height="900" loading="lazy" decoding="async" alt="The painting before the lettering: a lighthouse on a rock at sunrise, two dolphins leaping from blue swirling waves, birds overhead, and pencil guides for the text"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/footprints-5.webp" width="675" height="1200" loading="lazy" decoding="async" alt="Hands painting Hindi letters in brown over the pencil guides and the watercolour clouds"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/footprints-6.webp" width="675" height="1200" loading="lazy" decoding="async" alt="Two people painting large Hindi calligraphy in gold on a deep blue banner, a palette of gold paint between them"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/footprints-7.webp" width="1024" height="688" loading="lazy" decoding="async" alt="The lettering nearly done: the title Saurabhya above six lines of Hindi verse, a last word still being painted"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/footprints-8.webp" width="1200" height="900" loading="lazy" decoding="async" alt="The finished painting: the lighthouse, the dolphins and the sea, with six lines of Hindi verse in the sky"></figure>
+      </div>
+    </section>
+
+    <section class="wk-sec ba-door" id="sih" aria-labelledby="sih-t" data-year="2023">
+      <div class="wk-dotmark" aria-hidden="true"><canvas></canvas><svg viewBox="0 0 100 100"><path pathLength="1" d="M12 38 L88 38 L88 66 L62 66 L54 56 L46 56 L38 66 L12 66 Z M22 52 m-7 0 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 M78 52 m-7 0 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 M30 38 C 34 22, 66 22, 70 38"/></svg></div>
+      <p class="ba-door-n">Hackathon <span>September to December 2023</span></p>
+      <h2 id="sih-t">Smart India Hackathon, Chittoor</h2>
+      <div class="ba-body">
+        <p>That year the government announced the Smart India Hackathon. A senior wanted to team up with our society because we did augmented reality, so I joined, with some of my seniors.</p>
+        <p>Our problem: a VR training simulator for NDRF trainees. None of us had built VR before. We found Unity's learning kit for VR, learned it in a week, and built the simulator.</p>
+        <p>We cleared the internal rounds and reached the finals at SVCET, Chittoor, on 19 and 20 December: 36 hours of building. We didn't win, but we came back with a lot of memories.</p>
+      </div>
+      <blockquote class="ba-quote">
+        <p>The hackathon clock ticks for a solid 36 hours, so make sure to recharge the day before.</p>
+        <cite>From my post after the finals</cite>
+      </blockquote>
+      <dl class="ba-facts">
+        <div><dt>1 week</dt><dd>from no VR at all to a working simulator</dd></div>
+        <div><dt>36 hours</dt><dd>of finals at SVCET, Chittoor</dd></div>
+      </dl>
+      <p class="ba-team"><b>Team Sambhav (C.O.M):</b> Divy Sharma (team leader), Adviti Gangwar, Janhavi Verma, Abhishek Sharma, Apurva Krishna Singh, Priyanshu Saini.</p>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/sih-2023-1.webp" width="800" height="533" loading="lazy" decoding="async" alt="Finalists in maroon team shirts on the Smart India Hackathon 2023 grand finale stage"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/sih-2023-2.webp" width="480" height="480" loading="lazy" decoding="async" alt="Abhishek holding up a Smart India Hackathon 2023 frame at the grand finale"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/sih-2023-3.webp" width="480" height="360" loading="lazy" decoding="async" alt="Team Sambhav in front of the Smart India Hackathon banner"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/sih-2023-4.webp" width="480" height="321" loading="lazy" decoding="async" alt="The team's finale ID cards on lanyards, laid out on a blue cloth"></figure>
+      </div>
+    </section>
+
+    <section class="wk-sec ba-door" id="conatus" aria-labelledby="conatus-t" data-year="2023">
+      <p class="ba-door-n">Society <span>November 2023 to May 2025</span></p>
+      <h2 id="conatus-t">Conatus</h2>
+      <div class="ba-body">
+        <p>At the Smart India Hackathon, our team leader, Divy Sharma, was a designer. He introduced me to UI and UX, and I loved the UX part. I started learning it, and in November I joined Conatus, the tech society, as a designer.</p>
+      </div>
+      <blockquote class="ba-quote">
+        <p>To amazing Team Conatus... Farewell 2021-25.</p>
+        <cite>My Instagram, May 2025</cite>
+      </blockquote>
+      <dl class="ba-facts">
+        <div><dt>Nov 2023</dt><dd>UX/UI Designer, Team Conatus</dd></div>
+      </dl>
+      <h3 class="ba-cases-t">Techno Conclave 2023</h3>
+      <p class="ba-when">December 2023</p>
+      <div class="ba-body">
+        <p>Techno Conclave is the annual techfest of design, entrepreneurship and technology, run by Team Conatus at AKGEC. In 2023 it ran for five days: a workshop on 2 December, then seminars from 4 to 7 December in the CS/IT Seminar Hall.</p>
+        <p>Divy Sharma, my senior, led the design. I was the junior lead designer, working on the branding, the posters, the website, the event pass and the rest of what people saw and held.</p>
+        <p>The fest had been promoted with a single poster before. This time it got a whole plan: posters and billboards, a poster for each speaker, a website with the schedule and registration, social media posts, and a pass.</p>
+        <p>The pass did more than we expected. It made check-in quicker, and a hole punch on it for each meal made the food go round with less waste.</p>
+      </div>
+      <dl class="ba-facts">
+        <div><dt>200+</dt><dd>entries</dd></div>
+        <div><dt>6</dt><dd>keynote sessions</dd></div>
+        <div><dt>2</dt><dd>workshops</dd></div>
+        <div><dt>20+</dt><dd>hours of learning</dd></div>
+      </dl>
+      <p class="ba-see">Divy's full case study: <a href="https://divysharma-com.vercel.app/p/techno" rel="noopener">Techno Conclave, by Divy Sharma</a>. The design images here are from it.</p>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/conatus-farewell.webp" width="615" height="614" loading="lazy" decoding="async" alt="Abhishek and a friend from Team Conatus, arms round each other, at the farewell"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-1.webp" width="1200" height="703" loading="lazy" decoding="async" alt="The Techno Conclave brand: learn, inspire, connect, empower, with the isometric line illustration"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-2.webp" width="1200" height="875" loading="lazy" decoding="async" alt="Empathy map of what students hear, see, think, feel, say and do before a techfest"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-3.webp" width="1200" height="900" loading="lazy" decoding="async" alt="The Techno Conclave 2023 poster on a display stand"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-4.webp" width="1200" height="709" loading="lazy" decoding="async" alt="The poster as a citylight billboard at a bus stop at night"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-5.webp" width="900" height="1200" loading="lazy" decoding="async" alt="The printed poster taped to the registration desk"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-6.webp" width="900" height="1200" loading="lazy" decoding="async" alt="The printed poster laid flat, with a marker pen beside it for scale"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-7.webp" width="1200" height="903" loading="lazy" decoding="async" alt="The main poster and a speaker standee outside the Civil Engineering department"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-8.webp" width="1200" height="903" loading="lazy" decoding="async" alt="Speaker standees for Shashank Jha and Abhishek Dubey"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-9.webp" width="1200" height="500" loading="lazy" decoding="async" alt="The Techno Conclave 2023 website, with the dates, the venue and a Register Now button"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-10.webp" width="1200" height="357" loading="lazy" decoding="async" alt="The event pass, front: keynotes, the workshop, snacks, dates and venue"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-11.webp" width="1200" height="350" loading="lazy" decoding="async" alt="The event pass, back, with the punch slots for meals"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-12.webp" width="900" height="1200" loading="lazy" decoding="async" alt="A speaker ID card for Saumya Chaudhary"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-13.webp" width="900" height="1200" loading="lazy" decoding="async" alt="The coordinator ID card"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-14.webp" width="1200" height="900" loading="lazy" decoding="async" alt="The Techno Conclave 2023 photo frame, drawn like a social media post, in the CSIT block corridor"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-15.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Abhishek and a friend posing in the photo frame"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-16.webp" width="1200" height="800" loading="lazy" decoding="async" alt="The audience together in the seminar hall"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/techno-17.webp" width="1200" height="800" loading="lazy" decoding="async" alt="A group of attendees in front of the Techno Conclave 2023 frame"></figure>
+      </div>
+    </section>
+
+
+    <section class="wk-sec ba-door" id="ide-2024" aria-labelledby="ide-2024-t" data-year="2024">
+      <p class="ba-door-n">Bootcamp <span>February 2024</span></p>
+      <h2 id="ide-2024-t">IDE Bootcamp, the first time</h2>
+      <div class="ba-body">
+        <p>With Apurva Krishna Singh and Priyanshu Saini, I took part in the Innovation, Design and Entrepreneurship (IDE) Bootcamp. Our idea was a virtual reality training simulator for the defence and healthcare industries.</p>
+        <p>The presentation didn't go exactly as planned, but we learned a lot from the judges' feedback, and it helped us refine the idea.</p>
+      </div>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/ide-2024-1.webp" width="800" height="600" loading="lazy" decoding="async" alt="The team at a table with the judges at the IDE Bootcamp"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/ide-2024-2.webp" width="480" height="360" loading="lazy" decoding="async" alt="Another view of the team with the judges after the pitch"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/ide-2024-3.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Abhishek and his teammates with the mentors and an expert at the IDE Bootcamp, Jaypee Institute of Information Technology, Noida"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/ide-2024-4.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Certificate of Appreciation to team BioBloom, one of the best performing teams in the idea pitching session of the IDE Bootcamp Phase-II, 29 January to 2 February 2024, at Jaypee Institute of Information Technology, Noida"></figure>
+      </div>
+    </section>
+
+    <section class="wk-sec ba-door" id="jodhpur" aria-labelledby="jodhpur-t" data-year="2024">
+      <p class="ba-door-n">Trip <span>February 2024</span></p>
+      <h2 id="jodhpur-t">IIT Jodhpur</h2>
+      <blockquote class="ba-quote">
+        <p>It was a great experience to visit Jodhpur, enjoyed a lot and learnt more.</p>
+        <cite>My Instagram, February 2024</cite>
+      </blockquote>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/jodhpur-1.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Abhishek, arms crossed, at the lit-up main gate of IIT Jodhpur at dusk, between two silver palms"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/jodhpur-2.webp" width="1200" height="900" loading="lazy" decoding="async" alt="A selfie with three friends in woolly caps and scarves at a metro station at night, setting off"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/jodhpur-3.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Another take of the same metro selfie, everyone a little more awake"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/jodhpur-4.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Five friends wrapped in railway blankets on the platform beside the AC three-tier coach"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/jodhpur.webp" width="640" height="640" loading="lazy" decoding="async" alt="Abhishek in front of a fan of long wooden spears mounted on a wall, in Jodhpur"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/jodhpur-5.webp" width="1200" height="900" loading="lazy" decoding="async" alt="A crowded night selfie with friends in the middle of a packed fest ground"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/jodhpur-6.webp" width="900" height="1200" loading="lazy" decoding="async" alt="A mirror selfie in a black and white check shirt"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/jodhpur-7.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Two friends on a hostel bed, one grinning, the other with his face covered in birthday cake"></figure>
+      </div>
+    </section>
+
+
+    <section class="wk-sec ba-door" id="vision" aria-labelledby="vision-t" data-year="2024">
+      <p class="ba-door-n">Workshop, Centre of Metaverse <span>May 2024</span></p>
+      <h2 id="vision-t">Vision</h2>
+      <div class="ba-body">
+        <p>Organising the Vision workshop with the Centre of Metaverse was an incredible experience. It was an introduction to the world of AR and VR.</p>
+        <p>Day one was AR, VR, 3D modelling and careers in these fields, then a hands-on session in Blender. Day two was development in Unity: image tracking with the Vuforia engine and building a database. I helped students build an AR app with Vuforia image tracking, add interfaces in Unity for mobile, and build it for Android.</p>
+        <p>At the end of each day a quiz tied what we had learned to anime and the real world, and picked the students for VR hands-on time. Our goal was to introduce students to the Centre of Metaverse, and we achieved it.</p>
+      </div>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/vision-1.webp" width="800" height="632" loading="lazy" decoding="async" alt="The Centre of Metaverse team in black T-shirts in front of the Metaverse Centre of Excellence sign"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/vision-2.webp" width="480" height="640" loading="lazy" decoding="async" alt="Abhishek at the AKGEC lectern with a laptop, speaking to the room"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/vision-3.webp" width="480" height="640" loading="lazy" decoding="async" alt="A speaker pointing at a slide that says Here we are, during the workshop"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/vision-4.webp" width="480" height="360" loading="lazy" decoding="async" alt="Students in the seminar hall watching a session"></figure>
+      </div>
+    </section>
+
+    <section class="wk-sec ba-door" id="odyssey" aria-labelledby="odyssey-t" data-year="2024">
+      <p class="ba-door-n">Event, IIT Delhi <span>May 2024</span></p>
+      <h2 id="odyssey-t">Design Odyssey</h2>
+      <div class="ba-body">
+        <p>I went to the Design Odyssey at the Department of Design, IIT Delhi, with my mates Apurva Krishna Singh, Krishna Mahajan, Kavyansh Gupta, Preet Rajput, Aparna Singh and Vanshika Goyal. It showed us that creativity is a continuous journey of exploring new ideas.</p>
+        <ul class="ba-also">
+          <li>Day one: the keynote, and a zine workshop where we made our own zines.</li>
+          <li>Day two: the exhibition, from traditional crafts to modern innovations.</li>
+          <li>Day three: a typography workshop where we made our own type, and keynotes on storytelling and AI in design.</li>
+        </ul>
+      </div>
+      <blockquote class="ba-quote">
+        <p>Dreams do come true... IIT Delhi!</p>
+        <cite>My Instagram, June 2024</cite>
+      </blockquote>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/design-odyssey-1.webp" width="800" height="600" loading="lazy" decoding="async" alt="Abhishek in front of the Indian Institute of Technology Delhi building"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/design-odyssey-2.webp" width="480" height="360" loading="lazy" decoding="async" alt="The group of friends in front of IIT Delhi"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/design-odyssey-3.webp" width="480" height="640" loading="lazy" decoding="async" alt="Abhishek giving a thumbs up in the Department of Design's hall"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/design-odyssey-4.webp" width="480" height="640" loading="lazy" decoding="async" alt="A project on show at the Design Odyssey exhibition"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-dream.webp" width="568" height="568" loading="lazy" decoding="async" alt="The IIT Delhi name on the building in Hindi and English"></figure>
+      </div>
+    </section>
+
+    <section class="wk-sec ba-door" id="hundredx" aria-labelledby="hundredx-t" data-year="2024">
+      <p class="ba-door-n">Meetup, Delhi <span>July 2024</span></p>
+      <h2 id="hundredx-t">100xDevs meetup</h2>
+      <div class="ba-body">
+        <p>My first 100xDevs meetup, organised by Harkirat Singh: sessions with Manu Arora, Raj Vikramaditya and Sameer Sadana, and takeaways from Harkirat Singh himself. I wrote about the journeys, the lessons and the advice in a post on Medium.</p>
+      </div>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/100xdevs-1.webp" width="750" height="1000" loading="lazy" decoding="async" alt="Abhishek beside the Delhi Meetup poster at night"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/100xdevs-2.webp" width="480" height="640" loading="lazy" decoding="async" alt="A selfie of Abhishek with Harkirat Singh at the meetup"></figure>
+      </div>
+    </section>
+
+    <section class="wk-sec ba-door" id="microsoft" aria-labelledby="microsoft-t" data-year="2024">
+      <p class="ba-door-n">Event, Microsoft <span>August 2024</span></p>
+      <h2 id="microsoft-t">No-Code, Design and AI</h2>
+      <div class="ba-body">
+        <p>A memorable day at Microsoft, at the No-Code, Design and AI event hosted by the Azure Development Community, with speakers from EPYC, Microsoft, boAt and Hike.</p>
+      </div>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/vision-1.webp" width="900" height="1200" loading="lazy" decoding="async" alt="The back of the Centre of Metaverse hoodie: METAVERSE over a statue melting into purple, inside a line-drawn grid room, with the Blender, Unity, Unreal and Adobe marks and 2024"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/vision-2.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Abhishek in a black hoodie with a friend in a floral dress, in the lab with laptops along the desk"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/azure-event-1.webp" width="800" height="640" loading="lazy" decoding="async" alt="Abhishek in a striped shirt in a bright lobby at Microsoft"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/azure-event-2.webp" width="480" height="853" loading="lazy" decoding="async" alt="The Capital Gate building against a blue sky"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/azure-event-3.webp" width="480" height="639" loading="lazy" decoding="async" alt="A long white corridor with a patterned marble floor"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/azure-event-4.webp" width="480" height="360" loading="lazy" decoding="async" alt="The whole audience in a group photo at the event"></figure>
+      </div>
+    </section>
+
+
+    <section class="wk-sec ba-door" id="not-found" aria-labelledby="not-found-t" data-year="2024">
+      <div class="wk-dotmark" aria-hidden="true"><canvas></canvas><svg viewBox="0 0 100 100"><path pathLength="1" d="M32 14 L68 14 L68 34 C 68 46, 60 54, 50 54 C 40 54, 32 46, 32 34 Z M32 20 L20 20 C 20 30, 26 36, 33 38 M68 20 L80 20 C 80 30, 74 36, 67 38 M50 54 L50 70 M40 70 L60 70 L60 84 L40 84 Z"/></svg></div>
+      <p class="ba-door-n">Hackathon, IIT Delhi <span>October 2024</span></p>
+      <h2 id="not-found-t">404 Not Found wins</h2>
+      <div class="ba-story">
+        <p class="ba-story-k">The UX Hackathon at IIT Delhi. I led the team: Apurva Krishna Singh, Krishna Mahajan and Nitish Kumar.</p>
+        <ol class="ba-beats">
+          <li>I overslept on day one and arrived two hours late.</li>
+          <li>We spent an hour researching both problem statements, picked one at noon, and built everything in 2.5 hours.</li>
+          <li>We reached the top 10 of 171 teams, even though I had typed the wrong team name on the submission.</li>
+          <li>We wrote the presentation standing on the metro.</li>
+          <li>When the judges called "404 Not Found", we thought for a second we were out. Then it hit us: "Yee, we wonnnnnn!"</li>
+        </ol>
+        <p class="ba-story-end">The year before, at the same hackathon, we had lost in the final.</p>
+      </div>
+      <dl class="ba-facts">
+        <div><dt>Top 10</dt><dd>of 171 teams, then first place</dd></div>
+        <div><dt>2.5 hours</dt><dd>from a problem statement to a product</dd></div>
+      </dl>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-14.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Abhishek, Apurva Krishna Singh, Nitish Kumar and Krishna Mahajan holding their first-position certificates from the UX Hackathon in a lecture hall at IIT Delhi"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-15.webp" width="1200" height="900" loading="lazy" decoding="async" alt="The four winners with two of the organisers, certificates in hand, in front of a wooden slatted wall"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-1.webp" width="800" height="600" loading="lazy" decoding="async" alt="The four of 404 Not Found holding their certificates behind the Rendezvous letters at IIT Delhi"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-2.webp" width="480" height="360" loading="lazy" decoding="async" alt="The team with their certificates and a mentor"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-3.webp" width="480" height="360" loading="lazy" decoding="async" alt="A certificate of achievement held up in front of IIT Delhi"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-4.webp" width="480" height="640" loading="lazy" decoding="async" alt="Abhishek with his certificate in front of IIT Delhi"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-5.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Raju Meher's poster on the visual documentation of the Sambalpuri Bandha-kala saree, with his books on the table"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-6.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Preetom Gogoi's poster on UI design for electric two-wheelers, with his comics and prints on the table"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-7.webp" width="900" height="1200" loading="lazy" decoding="async" alt="A poster on branding and publication design on Multilingual India for the New Delhi World Book Fair 2024"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-8.webp" width="1200" height="900" loading="lazy" decoding="async" alt="A process sheet: an illustration of two friends reading, from first scribble to final colour"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-9.webp" width="1200" height="900" loading="lazy" decoding="async" alt="An illustration of a grandmother reading a story to two children, with a ghost rising from the book"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-10.webp" width="1200" height="900" loading="lazy" decoding="async" alt="An illustration sheet on who the grandmother story is for, where it is used and why"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-11.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Ideation sheet for Vidhya, a mascot of a girl in a dupatta cape, with notes on the bindi, cape and colours"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-12.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Mascot sheet for Vidhya, mapping her personality, aesthetic, typography and use cases"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/iit-delhi-13.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Typography exploration of the Hindi letter ka in pink, green and black marker"></figure>
+      </div>
+    </section>
+
+    <section class="wk-sec ba-door" id="wallet" aria-labelledby="wallet-t" data-year="2024">
+      <p class="ba-door-n">Hackathon, Tutedude <span>October 2024</span></p>
+      <h2 id="wallet-t">The Shared Wallet</h2>
+      <div class="ba-body">
+        <p>Managing shared family expenses, like groceries or holidays, often leads to confusion. Tracking who paid what shouldn't be a hassle. For a Tutedude hackathon, with Krishna Mahajan, Nitish Kumar, Apurva Krishna Singh and Ashirwad Gupta, I designed a Shared Wallet for PhonePe:</p>
+        <ol class="ba-beats">
+          <li>Easy contributions into the shared wallet.</li>
+          <li>Clear tracking of each person's contributions and spending.</li>
+          <li>Spending limits.</li>
+          <li>Permissions: admin, contributor or viewer.</li>
+          <li>Real-time notifications on every transaction.</li>
+        </ol>
+      </div>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/tutedude-1.webp" width="800" height="800" loading="lazy" decoding="async" alt="The PhonePe Shared Wallet case study cover with three phone screens"></figure>
+      </div>
+    </section>
+
+    <section class="wk-sec ba-door" id="rescuex" aria-labelledby="rescuex-t" data-year="2025">
+      <p class="ba-door-n">Bootcamp <span>17 to 21 February 2025</span></p>
+      <h2 id="rescuex-t">RescueX, top 5</h2>
+      <div class="ba-body">
+        <p>Our team secured a top 5 spot at the IDE Bootcamp organised by the Indian government, at CT Group of Institutions. We went in as Team 404-Not Found, to use virtual reality on real-world problems. Our idea, RescueX, is a VR training platform for industry.</p>
+        <p>Every day was packed: design thinking, pitching, business strategy, funding, IP and patents, user experience and ergonomics. Learning, unlearning, and growing together.</p>
+      </div>
+      <p class="ba-team"><b>Team 404-Not Found:</b> Apurva Krishna Singh, Sahil Tomar, Krishna Mahajan, Kartikesh Upadhyay, Abhishek Sharma.</p>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/ide-2025-1.webp" width="800" height="533" loading="lazy" decoding="async" alt="The top teams on stage at the IDE Bootcamp"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/ide-2025-2.webp" width="480" height="298" loading="lazy" decoding="async" alt="Team 404-Not Found on stage with their certificates and the organisers"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/ide-2025-3.webp" width="480" height="359" loading="lazy" decoding="async" alt="The team smiling with their certificates"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/ide-2025-4.webp" width="480" height="319" loading="lazy" decoding="async" alt="Participants listening in the bootcamp hall"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/ide-2025-5.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Apurva Krishna Singh, Sahil Tomar, Abhishek, Krishna Mahajan and Kartikesh Upadhyay with their certificates in front of the IDE Bootcamp banners"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/ide-2025-6.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Abhishek in front of the stage at CT Institute, Jalandhar, holding RescueX's Certificate of Appreciation and his Certificate of Participation"></figure>
+      </div>
+    </section>
+
+
+    <section class="wk-sec ba-door" id="incursion" aria-labelledby="incursion-t" data-year="2025">
+      <div class="wk-dotmark" aria-hidden="true"><canvas></canvas><svg viewBox="0 0 100 100"><path pathLength="1" d="M14 30 L14 14 L30 14 M70 14 L86 14 L86 30 M86 70 L86 86 L70 86 M30 86 L14 86 L14 70 M50 30 L66 39 L66 59 L50 68 L34 59 L34 39 Z M34 39 L50 48 L66 39 M50 48 L50 68"/></svg></div>
+      <p class="ba-door-n">Event, Centre of Metaverse <span>2 May 2025, CSIT Block, AKGEC</span></p>
+      <h2 id="incursion-t">Incursion</h2>
+      <div class="ba-body">
+        <p>The Centre of Metaverse was a new society. Its domains were 3D modelling, development and games, and very few students were interested in them. Most college events were boring lectures, while students come to events to have fun and learn. So we turned a whole block of the building into a game.</p>
+        <p>We built an app with ten riddles. Teams read a riddle, found the spot it pointed to, and scanned it. If the scan opened a 3D object, the riddle was solved. Winners got rewards and hands-on time in VR.</p>
+        <p>We partnered with Bharat XR. Sairam Kaushik, Developer Relations at Bharat XR, gave a session on AR Snap filters and how to make them. We also showed how to make 3D objects in Blender, and how our app made a scan pop up a 3D object. We planned the event, ran the marketing and branding, gamified it, and designed goodies so people would remember it.</p>
+        <p>The last event had 50 participants. This one had 200 students register and attend, which was the most the hall could hold.</p>
+      </div>
+      <dl class="ba-facts">
+        <div><dt>50 to 200</dt><dd>students, a full hall</dd></div>
+        <div><dt>10</dt><dd>riddles across the CSIT Block</dd></div>
+      </dl>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/incursion-poster.webp" width="640" height="640" loading="lazy" decoding="async" alt="The Incursion poster: the word Incursion over a figure in a VR headset breaking into glitches"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/incursion-tee-1.webp" width="1200" height="900" loading="lazy" decoding="async" alt="The back of the Incursion T-shirt: METAVERSE, ESTD 2022, a chrome hand holding a wireframe globe in a line-drawn arch, and Dream, Design, Develop"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/incursion-tee-2.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Abhishek, arms crossed, in the Incursion T-shirt with the Centre of Metaverse logo on the front, in the hall"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/incursion-3.webp" width="1200" height="900" loading="lazy" decoding="async" alt="The hall full to the back rows, students with laptops open, waiting for Incursion to start"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/incursion-4.webp" width="1200" height="900" loading="lazy" decoding="async" alt="The Centre of Metaverse team in black T-shirts in front of the screen, the front row with fingers to their lips"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/incursion-5.webp" width="1200" height="900" loading="lazy" decoding="async" alt="The team and two faculty members in the lobby, by the lifts and the brick wall"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/incursion-6.webp" width="904" height="1200" loading="lazy" decoding="async" alt="Abhishek and Preet Rajput in matching black Centre of Metaverse hoodies, Preet wearing his badge"></figure>
+        <figure><a href="https://www.instagram.com/centre.of.metaverse/reel/DJB2O6tJf6J/" rel="noopener"><img src="/abhishek-sharma/assets/img/design/about/incursion-reel-2.webp" width="360" height="640" loading="lazy" decoding="async" alt="Reel on Instagram: the Incursion goodies T-shirt in black with the Centre of Metaverse print"></a></figure>
+        <figure><a href="https://www.instagram.com/centre.of.metaverse/reel/DJBUeNpzGqp/" rel="noopener"><img src="/abhishek-sharma/assets/img/design/about/incursion-reel-3.webp" width="361" height="640" loading="lazy" decoding="async" alt="Reel on Instagram: This was the chaos in the last event, we're doubling it down on May 2nd"></a></figure>
+        <figure><a href="https://www.instagram.com/centre.of.metaverse/reel/DJGx2KyJKch/" rel="noopener"><img src="/abhishek-sharma/assets/img/design/about/incursion-reel-1.webp" width="360" height="640" loading="lazy" decoding="async" alt="Reel on Instagram: the AKGEC campus with a wireframe globe sculpture"></a></figure>
+      </div>
+    </section>
+
+    <section class="wk-sec ba-door" id="google" aria-labelledby="google-t" data-year="2025">
+      <p class="ba-door-n">Event, Hyatt Regency <span>May 2025</span></p>
+      <h2 id="google-t">Google Cloud Summit India</h2>
+      <div class="ba-body">
+        <p>With Sahil Tomar, I explored the sandbox, where Google teams showed Imagen 3, Veo 2, Chirp and Lyria, then the keynote, "You can just build things!", and a panel on the AI-powered developer.</p>
+        <p>In the Cloud Hero lab we had to finish labs quickly and correctly to earn points, building real-world AI applications with Gemini and Imagen. I was super happy to get 2nd place out of 55.</p>
+      </div>
+      <dl class="ba-facts">
+        <div><dt>2nd of 55</dt><dd>in the Cloud Hero lab</dd></div>
+      </dl>
+      <div class="ba-photos">
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-1.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Karthik Padmanabhan of Google Cloud introduced on the keynote stage"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-2.webp" width="1000" height="750" loading="lazy" decoding="async" alt="A talk on the tools that integrate and extend Google Workspace"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-3.webp" width="750" height="1000" loading="lazy" decoding="async" alt="The speaker in front of a slide reading Redefine what's possible"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-4.webp" width="1000" height="750" loading="lazy" decoding="async" alt="The Cloud Hero game overview: four labs to build real-world AI applications with Gemini and Imagen"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-5.webp" width="1000" height="750" loading="lazy" decoding="async" alt="The Cloud Hero winners in red capes on the Google Cloud Summit India stage, 8 May 2025"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-6.webp" width="1000" height="750" loading="lazy" decoding="async" alt="The Cloud Hero winners in red capes, another take"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-7.webp" width="750" height="1000" loading="lazy" decoding="async" alt="Abhishek in the red Cloud cape at the India wall"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-8.webp" width="750" height="1000" loading="lazy" decoding="async" alt="Abhishek in the red Cloud cape, arms crossed, at the Google Cloud Summit India wall"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-9.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Abhishek smiling in front of the Google Cloud Summit India screen"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-10.webp" width="1000" height="750" loading="lazy" decoding="async" alt="Abhishek with his arms crossed in front of the Google Cloud Summit India screen"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-11.webp" width="750" height="1000" loading="lazy" decoding="async" alt="Abhishek with his arms crossed at the Google Cloud Summit wall"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-12.webp" width="750" height="1000" loading="lazy" decoding="async" alt="Abhishek beside the Google Cloud Summit banner"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-13.webp" width="750" height="1000" loading="lazy" decoding="async" alt="Abhishek inside the big green Google Cloud Summit ring"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-14.webp" width="777" height="1000" loading="lazy" decoding="async" alt="Abhishek inside the big green Google Cloud Summit ring, another take"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-15.webp" width="750" height="1000" loading="lazy" decoding="async" alt="A mirror selfie of Abhishek and a friend in the hotel lobby"></figure>
+        <figure><img src="/abhishek-sharma/assets/img/design/about/google-summit-16.webp" width="750" height="1000" loading="lazy" decoding="async" alt="The same mirror selfie, from a step back"></figure>
+      </div>
+    </section>
+
+
+    <!-- The years in order, for anyone who wants the list -->
+    <section class="wk-sec ba-years" id="years" aria-labelledby="years-t">
+      <h2 id="years-t">The years, in order</h2>
+      <ol class="ba-tl">
+        <li><time>Nov 2022</time><span><a href="#akgec">B.Tech, Information Technology, AKGEC</a></span></li>
+        <li><time>May 2023</time><span><a href="#com">Centre of Metaverse</a></span></li>
+        <li><time>May 2023</time><span><a href="#footprints">Footprints</a></span></li>
+        <li><time>Sep 2023</time><span><a href="#sih">Smart India Hackathon</a></span></li>
+        <li><time>Nov 2023</time><span><a href="#conatus">Conatus</a></span></li>
+        <li><time>Dec 2023</time><span><a href="#conatus">Techno Conclave 2023</a></span></li>
+        <li><time>Feb 2024</time><span><a href="#ide-2024">IDE Bootcamp</a></span></li>
+        <li><time>Feb 2024</time><span><a href="#jodhpur">IIT Jodhpur</a></span></li>
+        <li><time>May 2024</time><span><a href="#vision">Vision</a></span></li>
+        <li><time>May 2024</time><span><a href="#odyssey">Design Odyssey, IIT Delhi</a></span></li>
+        <li><time>Jul 2024</time><span><a href="#hundredx">100xDevs meetup</a></span></li>
+        <li><time>Aug 2024</time><span><a href="#microsoft">No-Code, Design and AI at Microsoft</a></span></li>
+        <li><time>Oct 2024</time><span><a href="#not-found">404 Not Found wins at IIT Delhi</a></span></li>
+        <li><time>Oct 2024</time><span><a href="#wallet">The Shared Wallet</a></span></li>
+        <li><time>Feb 2025</time><span><a href="#rescuex">RescueX, top 5</a></span></li>
+        <li><time>May 2025</time><span><a href="#incursion">Incursion</a></span></li>
+        <li><time>May 2025</time><span><a href="#google">Google Cloud Summit India</a></span></li>
+      </ol>
+    </section>
+
+    <!-- The loop: the corridor's end goes back to the start -->
+    <section class="ba-loop" aria-label="Back to the start">
+      <code>while (designing) { look(); make(); look(); }</code>
+      <a class="ba-again quipped" href="#cover">Go round again<span class="quip quip-tilt" aria-hidden="true" data-by="claude">it's a loop. obviously.</span></a>
+    </section>
+
+  </main>
+
+  <!-- The footer, after oryzo.ai's: a stream of short lines runs across the dark, jumbled. The figure from the mark
+       walks into it after the pointer and pushes the lines apart; the ones he touches straighten along the flow and
+       light up, then slowly fall back into a tangle. -->
+  <footer class="ab-foot" data-theme="dark">
+    <canvas class="ab-flow" aria-hidden="true"></canvas>
+    <div class="ab-foot-top">
+      <div class="ab-foot-say">
+        <p>That is the loop:</p>
+        <p>look closely, make carefully, look again.</p>
+        <a class="ab-pill ab-foot-pill roll" href="https://human-in-loop.dev/contact/"><span class="roll-in"><span>Start a project</span><span aria-hidden="true">Start a project</span></span><span class="ab-pill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+    <div class="ab-foot-bot">
+      <div class="ab-share">
+        <p class="ab-share-k draft">Drawn by two humans</p>
+        <p class="ab-share-t draft">Send it to someone<br>who likes lines</p>
+        <button class="ab-copy quipped" type="button" data-done="Copied"><span class="ab-copy-t">Copy link</span><span class="quip quip-pill" aria-hidden="true">Go on, they will like it.</span></button>
+      </div>
+      <nav class="ab-foot-nav" aria-label="Footer">
+        <div>
+          <p class="ab-foot-k">Explore</p>
+          <ul>
+            <li><a href="https://human-in-loop.dev/#work">Work</a></li>
+            <li><a href="https://human-in-loop.dev/#services">Services</a></li>
+            <li><a href="https://human-in-loop.dev/ai/">AI loop</a></li>
+            <li><a href="https://human-in-loop.dev/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="ab-foot-k">For agents</p>
+          <ul>
+            <li><a class="quipped" href="https://human-in-loop.dev/llms.txt">llms.txt<span class="quip" aria-hidden="true">Hello, fellow crawlers.</span></a></li>
+            <li><a href="https://human-in-loop.dev/llms-full.txt">llms-full.txt</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p class="ab-foot-legal"><small>&copy; human-in-loop.dev</small></p>
+    </div>
+  </footer>
+</body>
+</html>
