@@ -4,7 +4,7 @@ I design. I build. I imagine the future.
 
 ## I build it
 I don't just design the product. I build it, and I own it until it ships.
-Tools: Framer, Figma, Claude, Notion, WordPress.
+Tools: Shopify, Framer, Figma, Claude, Notion, WordPress.
 
 ## Featured projects
 Blood, sweat, and tears were sacrificed.
@@ -21,8 +21,8 @@ I'm Abhishek, an Information Technology graduate with Honours who left the engin
 ## The Craft & the Kit
 Everything I reach for, from the first wireframe to the last line of code.
 - Design: interaction design, user flows, wireframing, prototyping, information architecture, UX research, usability testing, design systems, dashboards & data-viz, responsive.
-- Build: Figma, Framer, WordPress, HTML / CSS / JS, Unity, Claude Code, GitHub.
-- Lead: client POC, requirements & alignment, design QA, CRO, shipping ownership.
+- Build: Figma, Framer, WordPress, HTML / CSS / JS, Unity, AI-assisted development with Claude Code, GitHub, Shopify Online Store & POS, SKU generation & catalog setup, staff accounts & permissions.
+- Lead: client POC, requirements & alignment, design QA, CRO, shipping ownership, Shopify Online Store & POS rollout.
 
 ## How I work
 1. Find the real problem.
