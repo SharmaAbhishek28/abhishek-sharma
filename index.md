@@ -21,7 +21,7 @@ I'm Abhishek, an Information Technology graduate with Honours who left the engin
 ## The Craft & the Kit
 Everything I reach for, from the first wireframe to the last line of code.
 - Design: interaction design, user flows, wireframing, prototyping, information architecture, UX research, usability testing, design systems, dashboards & data-viz, responsive.
-- Build: Figma, Framer, WordPress, HTML / CSS / JS, Unity, AI-assisted development with Claude Code, GitHub, Shopify Online Store & POS, SKU generation & catalog setup, staff accounts & permissions.
+- Build: Figma, Framer, WordPress, HTML / CSS / JS, Unity, AI-assisted development with Claude Code, GitHub, Shopify development, SKU generation & catalog setup, staff accounts & permissions.
 - Lead: client POC, requirements & alignment, design QA, CRO, shipping ownership, Shopify Online Store & POS rollout.
 
 ## How I work
